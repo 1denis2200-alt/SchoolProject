@@ -1,0 +1,766 @@
+	ДОДАТОК А
+
+index.html
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Туристична компанія">
+    <meta name="keywords" content="Тури, Відпочинок, Подорожі">
+    <title>Головна - Туристична компанія</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Work+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="container-fluid bg-light py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <a href="index.html" class="d-inline-block">
+                    <img src="img/logo.png" alt="Туристична компанія" class="logo">
+                </a>
+            </div>
+            <div class="d-flex align-items-center">
+                <nav>
+                    <ul class="nav">
+                        <li class="nav-item"><a class="nav-link text-dark" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="tours.html">Тури</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </nav>
+                <button id="openForm" class="btn btn-primary ml-3">Зворотній відгук</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Слайдер -->
+    <section class="container mt-4">
+        <div id="mainCarousel" class="carousel slide" data-ride="carousel" data-interval="5000" data-pause="hover">
+
+            <!-- Індикатори -->
+            <ol class="carousel-indicators">
+                <li data-target="#mainCarousel" data-slide-to="0" class="active"></li>
+                <li data-target="#mainCarousel" data-slide-to="1"></li>
+                <li data-target="#mainCarousel" data-slide-to="2"></li>
+            </ol>
+
+            <!-- Слайди -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/slide1.jpg" class="d-block w-100" alt="Слайд 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/slide2.jpg" class="d-block w-100" alt="Слайд 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/slide3.jpg" class="d-block w-100" alt="Слайд 3">
+                </div>
+            </div>
+
+            <!-- Стрілки навігації -->
+            <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Назад</span>
+            </a>
+            <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Вперед</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Популярні тури -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Популярні тури</h2>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <img src="img/tour1.jpg" class="card-img-top" alt="Тур 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Тур в Карпати</h5>
+                        <p class="card-text">Гори, краєвиди, пригоди.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <img src="img/tour2.jpg" class="card-img-top" alt="Тур 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Одеса</h5>
+                        <p class="card-text">Море, пляжі, архітектура.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <img src="img/tour3.jpg" class="card-img-top" alt="Тур 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Київ</h5>
+                        <p class="card-text">Столиця, культура, історія.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <img src="img/tour4.jpg" class="card-img-top" alt="Тур 4">
+                    <div class="card-body">
+                        <h5 class="card-title">Львів</h5>
+                        <p class="card-text">Гастротур та старе місто.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Інформація -->
+    <section class="container my-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Про компанію</h3>
+                <p>Ми — українська туристична компанія, яка вже понад 10 років відкриває для мандрівників найкращі куточки України. Спеціалізуємось на авторських турах до Карпат, Львова, Одеси та Києва, де поєднуємо комфорт, яскраві враження та глибоке занурення в місцеву культуру.</p>
+                <p>Наші гіди — це закохані в Україну професіонали, які не просто супроводжують групу, а дарують кожному туристу відчуття відкриття чогось особливого. Ми створюємо як розважальні, гастрономічні та активні тури, так і спокійні вікенди для сімейного відпочинку чи романтичних мандрівок.</p>
+                <p>Понад 80% наших клієнтів повертаються знову. Бо Україна — це не просто напрямок, це емоція, яку ми допомагаємо відчути по-справжньому.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>Відгуки клієнтів</h3>
+                <div class="review">
+                    <strong>Олена, Маріуполь</strong>
+                    <p>Карпати з вами — це любов з першого погляду! Гори, гуцульська кухня, атмосфера — все було ідеально. Уже планую наступну подорож.</p>
+                </div>
+                <div class="review">
+                    <strong>Андрій, Львів</strong>
+                    <p>Тур до Одеси залишив море вражень! Прекрасна організація, професійний гід, цікаві локації. Діти були у захваті!</p>
+                </div>
+                <div class="review">
+                    <strong>Світлана, Київ</strong>
+                    <p>Побачити Київ з іншого боку було справжнім відкриттям. Не думала, що навіть у рідному місті можна відчути себе туристом.</p>
+                </div>
+                <div class="review">
+                    <strong>Ігор, Івано-Франківськ</strong>
+                    <p>Найкращі вікенди у Львові! Затишні готелі, смачна кухня, атмосфера старого міста — дякую вашій команді за відмінну організацію.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма зворотного відгуку -->
+    <section class="container my-5">
+        <h2 class="mb-4">Зворотній відгук</h2>
+        <form>
+            <div class="form-group">
+                <input type="email" class="form-control" placeholder="Ваш email">
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Тема">
+            </div>
+            <div class="form-group">
+                <textarea class="form-control" rows="4" placeholder="Ваше повідомлення"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+        </form>
+    </section>
+
+    <!-- Попап форма -->
+    <div id="popup-form" class="popup d-none">
+        <div class="popup-content">
+            <span id="closeForm" class="close">&times;</span>
+            <form id="contactForm">
+                <h2 class="mb-4">Задати питання</h2>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4" placeholder="Ваше повідомлення" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Надіслати</button>
+            </form>
+        </div>
+    </div>
+    <footer class="container-fluid bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-6 text-center text-md-left">
+                    <small>© 2025 Туристична компанія. Всі права захищені.</small>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <a href="#"><img src="img/fb-icon.png" alt="Facebook" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/insta-icon.png" alt="Instagram" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/telegram-icon.png" alt="Telegram" class="ml-2" width="90"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Кнопка Вгору -->
+    <button id="scrollToTopBtn" class="btn btn-primary" title="Вгору">↑</button>
+
+    <!-- Скрипти -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+contacts.html
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Туристична компанія">
+    <meta name="keywords" content="Контакти, Туристична компанія">
+    <title>Контакти - Туристична компанія</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Work+Sans&display=swap" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container-fluid bg-light py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <a href="index.html" class="d-inline-block">
+                    <img src="img/logo.png" alt="Туристична компанія" class="logo">
+                </a>
+            </div>
+            <div class="d-flex align-items-center">
+                <nav>
+                    <ul class="nav">
+                        <li class="nav-item"><a class="nav-link text-dark" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="tours.html">Тури</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </nav>
+                <button id="openForm" class="btn btn-primary ml-3">Зворотній відгук</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Контент сторінки Контакти -->
+    <main class="container my-5">
+        <h1 class="text-center mb-5">Контакти</h1>
+
+        <div class="row text-center mb-5">
+            <!-- Google Map -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-primary text-white">Карта</div>
+                    <div class="card-body p-0">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2539.762541139376!2d30.5234!3d50.4501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce57d3f65c7b%3A0x1234567890abcdef!2z0JrQuNC10L3RgtC40YfQtdC90LrQsCDQkNC70LDQsdCw0YAgMSwg0JrQvtCz0LDRgNC40Y8sINCa0LjQtdCy0YHRjNC60LAg0L7QsdC7LiwgMTAwMDA!5e0!3m2!1suk!2sua!4v1616161616161"
+                                width="100%"
+                                height="250"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-header bg-primary text-white">Найближчий тур стартує через</div>
+                    <div class="card-body">
+                        <h3 id="countdown" class="font-weight-bold text-danger">Завантаження...</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phone Contact -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-primary text-white">Телефон</div>
+                    <div class="card-body d-flex justify-content-center align-items-center">
+                        <a href="tel:+380000000000" class="btn btn-outline-primary">+38 (000) 000-00-00</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-primary text-white">E-Mail</div>
+                    <div class="card-body d-flex justify-content-center align-items-center">
+                        <a href="mailto:info@tour.com" class="btn btn-outline-primary">info@tour.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Форма зворотного відгуку -->
+    <section class="container my-5">
+        <h2 class="mb-4">Зворотній відгук</h2>
+        <form>
+            <div class="form-group">
+                <input type="email" class="form-control" placeholder="Ваш email">
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Тема">
+            </div>
+            <div class="form-group">
+                <textarea class="form-control" rows="4" placeholder="Ваше повідомлення"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+        </form>
+    </section>
+    <!-- Попап форма -->
+    <div id="popup-form" class="popup d-none">
+        <div class="popup-content">
+            <span id="closeForm" class="close">&times;</span>
+            <form id="contactForm">
+                <h2 class="mb-4">Задати питання</h2>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4" placeholder="Ваше повідомлення" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Надіслати</button>
+            </form>
+        </div>
+    </div>
+    <footer class="container-fluid bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-6 text-center text-md-left">
+                    <small>© 2025 Туристична компанія. Всі права захищені.</small>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <a href="#"><img src="img/fb-icon.png" alt="Facebook" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/insta-icon.png" alt="Instagram" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/telegram-icon.png" alt="Telegram" class="ml-2" width="90"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" class="btn btn-primary" title="Вгору">↑</button>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+tours.html
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Туристична компанія">
+    <meta name="keywords" content="Тури, Подорожі, Відпочинок">
+    <title>Тури - Туристична компанія</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Work+Sans&display=swap" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container-fluid bg-light py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <a href="index.html" class="d-inline-block">
+                    <img src="img/logo.png" alt="Туристична компанія" class="logo">
+                </a>
+            </div>
+            <div class="d-flex align-items-center">
+                <nav>
+                    <ul class="nav">
+                        <li class="nav-item"><a class="nav-link text-dark" href="index.html">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="tours.html">Тури</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </nav>
+                <button id="openForm" class="btn btn-primary ml-3">Зворотній відгук</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Контент сторінки Тури -->
+    <main class="container my-5">
+        <h1 class="text-center mb-5">Тури</h1>
+
+        <div class="row justify-content-center">
+            <!-- Тур Карпати -->
+            <div class="col-md-5 mb-4 mx-2">
+                <div class="card h-100">
+                    <img src="img/karpaty.jpg" class="card-img-top1" alt="Карпати">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Гірський релакс у Карпатах</h5>
+                        <p class="card-text">3 дні серед гір, водоспадів і гуцульської гостинності. Справжній відпочинок для душі.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тур Одеса -->
+            <div class="col-md-5 mb-4 mx-2">
+                <div class="card h-100">
+                    <img src="img/odesa.jpg" class="card-img-top1" alt="Одеса">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Морська Одеса</h5>
+                        <p class="card-text">Гастротур, море, старе місто і вечірні прогулянки узбережжям. Атмосфера, яку неможливо забути.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тур Київ -->
+            <div class="col-md-5 mb-4 mx-2">
+                <div class="card h-100">
+                    <img src="img/kyiv.jpg" class="card-img-top1" alt="Київ">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Невідомий Київ</h5>
+                        <p class="card-text">Вулички Подолу, панорами з пагорбів, сучасне мистецтво і традиційна кухня в одному турі.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тур Львів -->
+            <div class="col-md-5 mb-4 mx-2">
+                <div class="card h-100">
+                    <img src="img/lviv.jpg" class="card-img-top1" alt="Львів">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Смак Львова</h5>
+                        <p class="card-text">Кава, шоколад, легенди старого міста й унікальна архітектура. Все найкраще — за 2 дні.</p>
+                        <a href="#" class="btn btn-primary">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Форма зворотного відгуку -->
+    <section class="container my-5">
+        <h2 class="mb-4">Зворотній відгук</h2>
+        <form>
+            <div class="form-group">
+                <input type="email" class="form-control" placeholder="Ваш email">
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Тема">
+            </div>
+            <div class="form-group">
+                <textarea class="form-control" rows="4" placeholder="Ваше повідомлення"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+        </form>
+    </section>
+    <!-- Попап форма -->
+    <div id="popup-form" class="popup d-none">
+        <div class="popup-content">
+            <span id="closeForm" class="close">&times;</span>
+            <form id="contactForm">
+                <h2 class="mb-4">Задати питання</h2>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4" placeholder="Ваше повідомлення" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Надіслати</button>
+            </form>
+        </div>
+    </div>
+    <footer class="container-fluid bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-6 text-center text-md-left">
+                    <small>© 2025 Туристична компанія. Всі права захищені.</small>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <a href="#"><img src="img/fb-icon.png" alt="Facebook" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/insta-icon.png" alt="Instagram" class="ml-2" width="90"></a>
+                    <a href="#"><img src="img/telegram-icon.png" alt="Telegram" class="ml-2" width="90"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Кнопка вгору -->
+    <button id="scrollToTopBtn" class="btn btn-primary" title="Вгору">↑</button>
+    <!-- Підключення скриптів -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
+	ДОДАТОК Б
+
+style.css
+ 
+/* === ЗМІННІ ТЕМИ === */
+:root {
+	--primary-color: #007bff;
+	--primary-hover: #0056b3;
+	--text-dark: #333;
+	--text-muted: #666;
+	--background-light: #f9f9f9;
+	--card-radius: 12px;
+	--shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	--transition: 0.3s ease;
+}
+
+/* === ЗАГАЛЬНІ СТИЛІ === */
+body {
+	font-family: 'Work Sans', sans-serif;
+	background-color: var(--background-light);
+	color: var(--text-dark);
+	font-size: 1rem;
+	line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Space Grotesk', sans-serif;
+	font-weight: 600;
+	color: var(--text-dark);
+	margin-bottom: 0.75rem;
+}
+
+.logo {
+	height: 100px;
+	width: auto;
+	object-fit: contain;
+	display: block;
+}
+
+main h1 {
+	font-size: 2.5rem;
+	font-weight: 600;
+}
+
+main p.lead {
+	font-size: 1.25rem;
+	color: var(--text-muted);
+	line-height: 1.6;
+}
+
+/* === КНОПКИ === */
+#openForm {
+	transition: background-color var(--transition);
+}
+
+	#openForm:hover {
+		background-color: var(--primary-hover);
+		color: #fff;
+	}
+
+/* === АДАПТИВНИЙ СЛАЙДЕР === */
+.carousel-inner {
+	width: 100%;
+	height: 700px;
+}
+
+	.carousel-inner img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center center;
+	}
+
+@media (max-width: 768px) {
+	.carousel-inner {
+		height: 500px;
+	}
+}
+
+@media (max-width: 576px) {
+	.carousel-inner {
+		height: 400px;
+	}
+}
+
+/* === КАРТКИ === */
+.card {
+	border-radius: var(--card-radius);
+	box-shadow: var(--shadow);
+	overflow: hidden;
+	transition: transform var(--transition);
+}
+
+	.card:hover {
+		transform: translateY(-5px);
+	}
+
+.card-img-top1 {
+	height: 300px;
+	object-fit: cover;
+}
+
+.card-img-top {
+	height: 200px;
+	object-fit: cover;
+}
+
+.card-title {
+	font-size: 1.5rem;
+	font-weight: 600;
+	font-family: 'Space Grotesk', sans-serif;
+}
+
+.card-text {
+	font-size: 1rem;
+	color: var(--text-muted);
+	font-family: 'Work Sans', sans-serif;
+}
+
+.card a.btn {
+	transition: background-color var(--transition), color var(--transition);
+}
+
+	.card a.btn:hover {
+		background-color: var(--primary-hover);
+		color: #fff;
+	}
+
+/* === АДАПТИВНА ПОПАП-ФОРМА === */
+.popup {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+	padding: 15px;
+	box-sizing: border-box;
+}
+
+.popup-content {
+	background: rgba(255, 255, 255, 0.85);
+	backdrop-filter: blur(10px);
+	padding: 30px;
+	border-radius: var(--card-radius);
+	width: 100%;
+	max-width: 500px;
+	position: relative;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+	animation: fadeIn 0.3s ease-out;
+	box-sizing: border-box;
+}
+
+@media (max-width: 576px) {
+	.popup-content {
+		padding: 20px;
+	}
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: scale(0.95);
+	}
+
+	to {
+		opacity: 1;
+		transform: scale(1);
+	}
+}
+
+.close {
+	position: absolute;
+	top: 10px;
+	right: 15px;
+	font-size: 30px;
+	cursor: pointer;
+}
+
+/* === КНОПКА ВГОРУ === */
+#scrollToTopBtn {
+	position: fixed;
+	bottom: 40px;
+	right: 40px;
+	display: none;
+	z-index: 999;
+	border: none;
+	outline: none;
+	background-color: var(--primary-color);
+	color: white;
+	cursor: pointer;
+	padding: 10px 15px;
+	border-radius: 50%;
+	font-size: 18px;
+	transition: background-color var(--transition);
+}
+
+	#scrollToTopBtn:hover {
+		background-color: var(--primary-hover);
+	}
+
+/* === АДАПТИВНІСТЬ ШАПКИ === */
+@media (max-width: 768px) {
+	header .d-flex.align-items-center {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	header .d-none.d-md-block {
+		display: none !important;
+	}
+
+	header .d-flex.align-items-center img {
+		margin-bottom: 10px;
+	}
+
+	#openForm {
+		margin-top: 10px;
+	}
+}
+header .nav-link {
+	font-family: 'Space Grotesk', sans-serif;
+	font-weight: 600;
+	color: var(--text-dark) !important;
+	font-size: 1rem;
+	transition: color var(--transition);
+}
+
+	header .nav-link:hover {
+		color: var(--primary-color) !important;
+	}
+
+/* === АДАПТАЦІЯ ТЕКСТУ === */
+@media (max-width: 576px) {
+	main h1 {
+		font-size: 1.8rem;
+	}
+
+	main p.lead {
+		font-size: 1rem;
+	}
+}
+
+/* === УТИЛІТИ === */
+.d-none {
+	display: none;
+}
